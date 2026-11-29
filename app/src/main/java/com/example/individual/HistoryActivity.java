@@ -30,6 +30,12 @@ public class HistoryActivity extends AppCompatActivity {
         RefreshList(); // Lab 3 Slide 23
     }
 
+    @Override
+    protected void onResume() {
+        super.onResume();
+        RefreshList();
+    }
+
     // Refresh list view with SQLite data (Lab 3 Slide 22)
     public void RefreshList() {
         SQLiteDatabase db = dbcenter.getReadableDatabase(); // Lab 3 Slide 22
@@ -48,6 +54,7 @@ public class HistoryActivity extends AppCompatActivity {
             double finalCost = cursor.getDouble(5);
             register[cc] = month + " - RM " + String.format("%.2f", finalCost);
         }
+        cursor.close();
 
         ListView01 = (ListView) findViewById(R.id.listView1); // Lab 3 Slide 22
         ListView01.setAdapter(new ArrayAdapter<>(this, android.R.layout.simple_list_item_1, register)); // Lab 3 Slide 22

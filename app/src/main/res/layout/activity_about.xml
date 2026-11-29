@@ -12,24 +12,27 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="About Application"
+            android:text="About Developer"
             android:textSize="22sp"
             android:textStyle="bold"
             android:layout_gravity="center"
             android:layout_marginBottom="16dp" />
 
-        <!-- Student Information -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Developer Profile:"
-            android:textStyle="bold"
-            android:textSize="16sp" />
+        <!-- Student Picture (Required by Rubric) -->
+        <ImageView
+            android:id="@+id/ivProfilePic"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:src="@drawable/profile_pic"
+            android:scaleType="centerCrop"
+            android:contentDescription="Student Picture"
+            android:layout_marginBottom="16dp" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Full Name: [Your Name]\nStudent ID: [Your ID]\nCourse Code: ICT602\nCourse Name: Mobile Technology and Development\n\n© 2026 All Rights Reserved."
+            android:text="Full Name: MUHAMMAD NUR SYAFI BIN NOR AFFENDI\nStudent ID: 2024800686\nCourse Code: ICT602\nCourse Name: Mobile Technology and Development"
             android:layout_marginBottom="16dp" />
 
         <!-- Application GitHub Repository Clickable Link -->
@@ -44,23 +47,21 @@
             android:id="@+id/tvGithubLink"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text='<a href="https://github.com/noki-hue/Individual">https://github.com/noki-hue/Individual</a>'
+            android:text="https://github.com/noki-hue/Individual"
+            android:autoLink="web"
+            android:linksClickable="true"
             android:textSize="14sp"
             android:layout_marginBottom="16dp" />
 
-        <!-- Detailed App Instructions -->
+        <!-- Copyright Statement (Required by Rubric) -->
         <TextView
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="How to Use App:"
-            android:textStyle="bold"
-            android:textSize="16sp" />
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="1. Select the calculation month from the dropdown spinner.\n2. Key in electricity units used (1 to 1000 kWh).\n3. Adjust slider to set rebate percentage (0% to 5%).\n4. Tap CALCULATE BILL to view instant charges.\n5. Tap SAVE RECORD to save the entry to local SQLite.\n6. Tap VIEW HISTORY to inspect saved entries or remove old records."
-            android:layout_marginBottom="24dp" />
+            android:text="© 2026 Muhammad Nur Syafi Bin Nor Affendi. All Rights Reserved."
+            android:textAlignment="center"
+            android:textSize="12sp"
+            android:textStyle="italic"
+            android:layout_marginBottom="20dp" />
 
         <Button
             android:id="@+id/btnAboutBack"
