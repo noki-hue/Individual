@@ -120,22 +120,5 @@
                 android:text="ABOUT DEVELOPER"
                 android:layout_marginStart="4dp" />
         </LinearLayout>
-
-        <!-- How to Use App Instructions -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="How to Use App:"
-            android:textStyle="bold"
-            android:textSize="16sp"
-            android:layout_marginBottom="6dp" />
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="1. Select the calculation month from the dropdown spinner.\n2. Key in electricity units used (1 to 1000 kWh).\n3. Adjust the slider to set rebate percentage (0% to 5%).\n4. Tap CALCULATE BILL to view instant charges.\n5. Tap SAVE RECORD TO DATABASE to store the entry.\n6. Tap VIEW HISTORY to inspect, edit, or delete saved records."
-            android:textSize="14sp"
-            android:lineSpacingExtra="4dp" />
-
     </LinearLayout>
 </ScrollView>
